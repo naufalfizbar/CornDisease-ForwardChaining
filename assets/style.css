@@ -1,0 +1,143 @@
+:root{
+  --brand: #2563eb;      /* biru */
+  --brand-2:#22c55e;     /* hijau */
+  --bg1:#0b1220;
+  --bg2:#0f172a;
+}
+
+body{
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: radial-gradient(1200px 600px at 20% 0%, rgba(37,99,235,.25), transparent 60%),
+              radial-gradient(1000px 600px at 90% 20%, rgba(34,197,94,.18), transparent 60%),
+              linear-gradient(180deg, var(--bg1), var(--bg2));
+  min-height: 100vh;
+}
+
+.navbar-glass{
+  background: rgba(255,255,255,.06) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,.10);
+}
+
+.card-glass{
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+.text-soft{ color: rgba(255,255,255,.75); }
+.text-muted-soft{ color: rgba(255,255,255,.55) !important; }
+
+.badge-soft{
+  border: 1px solid rgba(255,255,255,.20);
+  background: rgba(255,255,255,.08);
+}
+
+.btn-yes{
+  background: linear-gradient(135deg, rgba(34,197,94,.95), rgba(34,197,94,.65));
+  border: none;
+}
+.btn-no{
+  background: linear-gradient(135deg, rgba(239,68,68,.95), rgba(239,68,68,.65));
+  border: none;
+}
+.btn-yes:hover, .btn-no:hover{ filter: brightness(1.05); }
+
+.kpill{
+  border-radius: 999px;
+  padding: .4rem .7rem;
+  font-size: .85rem;
+  border: 1px solid rgba(255,255,255,.18);
+  background: rgba(255,255,255,.06);
+}
+
+.hr-soft{ border-top: 1px solid rgba(255,255,255,.12); }
+
+.table-darksoft{
+  --bs-table-bg: rgba(255,255,255,.04);
+  --bs-table-border-color: rgba(255,255,255,.12);
+  --bs-table-color: rgba(255,255,255,.85);
+}
+
+a{ color: #93c5fd; }
+a:hover{ color:#bfdbfe; }
+
+.form-control, .form-select{
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.14);
+  color: rgba(255,255,255,.9);
+}
+.form-control:focus, .form-select:focus{
+  box-shadow: 0 0 0 .2rem rgba(37,99,235,.25);
+  border-color: rgba(37,99,235,.45);
+  background: rgba(255,255,255,.07);
+  color: rgba(255,255,255,.92);
+}
+
+.small-hint{ font-size: .85rem; color: rgba(255,255,255,.60); }
+
+/* warna teks global (lebih terang) */
+body{ color: rgba(248,250,252,1) !important; }
+
+/* khusus heading */
+h1,h2,h3,h4,h5,h6{
+  color: #e0f2fe !important;  /* lebih terang */
+}
+
+
+.score-accent{
+  color: #e0f2fe !important;
+}
+
+.gejala-accent{
+  color: #e0f2fe !important;
+}
+
+
+/* =========================
+   Bootstrap color overrides
+   ========================= */
+body{
+  /* Bootstrap variables (ini yang sering dipakai komponen) */
+  --bs-body-color: #f8fafc;
+  --bs-body-color-rgb: 248,250,252;
+  --bs-secondary-color: rgba(248,250,252,.78);
+  --bs-tertiary-color: rgba(248,250,252,.62);
+  --bs-emphasis-color: #e0f2fe;
+
+  color: var(--bs-body-color) !important;
+}
+
+/* Paksa utility bootstrap yang bikin teks jadi gelap */
+.text-dark,
+.text-body,
+.text-body-secondary,
+.text-muted,
+.text-secondary,
+.text-black,
+.text-black-50{
+  color: rgba(248,250,252,.78) !important;
+}
+
+/* Placeholder input sering terlihat gelap */
+.form-control::placeholder,
+.form-select::placeholder{
+  color: rgba(248,250,252,.55) !important;
+}
+
+/* Heading tetap accent */
+h1,h2,h3,h4,h5,h6{
+  color: #e0f2fe !important;
+}
+
+/* Fix dropdown option (browser native) */
+select.form-select{
+  color: rgba(248,250,252,.95) !important;
+  background-color: rgba(255,255,255,.06) !important;
+}
+
+select.form-select option{
+  color: #0b1220 !important;        /* teks gelap */
+  background-color: #ffffff !important; /* background putih */
+}
